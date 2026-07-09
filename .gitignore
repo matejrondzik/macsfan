@@ -1,0 +1,13 @@
+# Build output
+macsfan
+dist/
+*.o
+*.dSYM/
+MacsFan.app.zip
+
+# macOS
+.DS_Store
+
+# IDEs
+.idea/
+*.xcuserdata/
