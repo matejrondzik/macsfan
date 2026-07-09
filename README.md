@@ -73,6 +73,10 @@ Building from source avoids this entirely.
   - **Fans** — big gauge, target slider, quick speed buttons, stats
   - **Temperatures** — every sensor grouped by component, collapsible categories
   - **Automation** — create rules (*component + threshold + fan power*), watch live progress toward each threshold
+
+<div align="center">
+<img src="docs/main-window.png" width="820" alt="MacsFan main window — Overview with status card, fans and temperature history">
+</div>
 - **Settings** (⌘,) — Dock icon, menu bar style, units, language, update interval, safety options, launch at login.
 
 ### Command line
